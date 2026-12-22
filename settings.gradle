@@ -1,24 +1,10 @@
 pluginManagement {
     repositories {
-        mavenLocal()
         gradlePluginPortal()
-        maven {
-            url = uri('https://ldtteam.jfrog.io/artifactory/tableau/')
-            name = 'Tableau'
-        }
+        maven { url = 'https://maven.neoforged.net/releases' }
     }
 }
-
 plugins {
-    id 'com.ldtteam.tableau.all' version '0.0.114'
     id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
 }
-
 rootProject.name = 'domum-ornamentum'
-
-features {
-    usesGit = true
-    usesCurse = true
-}
-
-
