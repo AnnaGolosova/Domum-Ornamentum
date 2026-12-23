@@ -13,7 +13,9 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 sourceSets {
     main {
         java { srcDir 'src/api/java' }
-        resources { srcDir 'src/api/resources' }
+        // Meadowmark 26.1: the committed data generator output (recipes, loot tables, tags, blockstates, models,
+        // item definitions) is part of the jar, as in ldtteam's build
+        resources { srcDir 'src/api/resources'; srcDir 'src/datagen/generated/domum_ornamentum/server'; srcDir 'src/datagen/generated/domum_ornamentum/client' }
     }
 }
 
